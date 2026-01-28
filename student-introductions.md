@@ -19,7 +19,7 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 ### [Abilash]
 - **GitHub Username:** @SurenAbilash
 - **Location:** UOR
-- **Background:** Computer Science student in UOR
+- **Background:** Computer Science student in University of Ruhuna
 - **Learning Goals:** Get into IT industry
 - **Fun Fact:** This is my first github experience
 - **Date Added:** 28/01/2026
