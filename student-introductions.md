@@ -16,12 +16,12 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 <!-- Add your introduction below this line -->
 
-### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+### [Abilash]
+- **GitHub Username:** @SurenAbilash
+- **Location:** UOR
+- **Background:** Computer Science student
+- **Learning Goals:** Get into IT industry
+- **Fun Fact:** This is my first github experience
+- **Date Added:** 28/01/2026
 
 
